@@ -1,7 +1,6 @@
 ---
 name: workflow
-description: 'Use when starting or resuming a feature through the full QRSPI workflow.'
-when_to_use: 'Use for `/qrspi-x:workflow <feature-name>`. For one step, such as a standalone review, use that step''s skill directly.'
+description: 'Use when starting or resuming a feature through the full QRSPI workflow — for `/qrspi-x:workflow <feature-name>`. For one step, such as a standalone review, use that step''s skill directly.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---
@@ -42,6 +41,8 @@ Never read or edit `loop-state.json` or `history.jsonl` by hand. QRSPI artifacts
 ## Helper status and resume
 
 If `./qrspi/<feature>/` is missing, invoke `qrspi-x:init`. If it exists but `request.md` is missing, route to Init and stop.
+
+`./qrspi/` is gitignored by design (see [Workspace and artifacts](../../README.md#workspace-and-artifacts)), and several runtimes honor `.gitignore` in their content-search tools (e.g. Claude Code's Grep, and reportedly Glob) with no documented way to turn that off for a single check. A search-based existence check can therefore come back empty for a workspace that is actually on disk. Check existence by reading the known path directly — `./qrspi/<feature>/request.md` under the project root, read or `cat`/`stat`/`test -e`'d directly, not discovered by globbing or grepping for it — before concluding Init is needed. `./qrspi/` (or the project root itself) may be a symlink, for example into a shared location across git worktrees; resolve it as the filesystem does rather than rejecting or second-guessing a symlinked path. When in doubt, ask the human whether the feature has already been worked on rather than routing to Init on an inconclusive check.
 
 With the helper, run:
 

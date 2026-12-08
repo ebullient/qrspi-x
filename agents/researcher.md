@@ -28,6 +28,10 @@ Stay within the current project — the working directory containing (or parent 
 
 If `research.md` already exists, read it first. Keep answers for questions still in `queries.md`, add missing answers, and replace `## New Questions` with unknowns from this pass (empty if none). Drop answers for questions no longer present.
 
+## Greenfield check
+
+Before answering any question, check whether the project has source to research at all: an empty `git log`, or no tracked files outside `./qrspi/` and common scaffolding (README, license, lockfiles, CI config). If so, answer every question once with "Not found — greenfield project, no existing codebase" and the one check that established this (e.g. `git ls-files`), instead of re-running a full set of searches per question that can only ever come back empty.
+
 ## Research approach
 
 For each question in queries.md, systematically search the codebase:

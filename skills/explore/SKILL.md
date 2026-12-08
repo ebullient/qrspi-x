@@ -1,7 +1,6 @@
 ---
 name: explore
-description: 'Use when a QRSPI feature is not yet defined and the codebase needs surveying for gaps and candidate directions.'
-when_to_use: 'Use when the user wants a QRSPI exploration or does not yet know what to build. Skip it when the feature is clear; use `qrspi-x:init` instead.'
+description: 'Use when a QRSPI feature is not yet defined and the codebase needs surveying for gaps and candidate directions — when the user wants a QRSPI exploration or does not yet know what to build. Skip it when the feature is clear; use `qrspi-x:init` instead.'
 disable-model-invocation: false
 ---
 

@@ -38,7 +38,7 @@ The `tools:` frontmatter field should list the minimum toolset the agent needs.
 
 ### Skill frontmatter
 
-`when_to_use` should always say what to use *instead* for adjacent cases. Most of these skills are near-misses for each other, and the disambiguation is what stops the wrong one firing.
+There is no separate `when_to_use` field — it isn't part of the portable [Agent Skills spec](https://agentskills.io/specification#frontmatter), which only defines `name`, `description`, `license`, `compatibility`, `metadata`, and the experimental `allowed-tools`. Fold the disambiguation into `description` itself, following an em dash: what the skill does, then what to use *instead* for adjacent cases. Most of these skills are near-misses for each other, and the disambiguation is what stops the wrong one firing.
 
 Each skill opens with a `## Core Philosophy` section of one or two lines — the single rule that skill exists to enforce ("Only review, never fix", "Execute the plan, don't deviate"). Keep it that short. It's the line that survives when everything else is skimmed.
 

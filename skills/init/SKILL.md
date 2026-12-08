@@ -1,7 +1,6 @@
 ---
 name: init
-description: 'Use when starting a QRSPI feature workspace before Query.'
-when_to_use: 'Use when starting a new QRSPI feature before Query. If the feature is already clear but Init was skipped, run Init before Query.'
+description: 'Use when starting a QRSPI feature workspace before Query — a new QRSPI feature before Query, or, if the feature is already clear but Init was skipped, before Query is run.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---
@@ -24,8 +23,9 @@ Capture what's being built, in the user's own words, before any question-generat
 2. Determine the feature name as a short kebab-case identifier matching `[a-z0-9]+(?:-[a-z0-9]+)*`. Reject path separators, `.`/`..`, and `explore` (reserved for surveys).
 3. If `request.md` exists, treat it as the captured intent and a resume. If it does not exist, capture it as a new request.
 4. Confirm `./qrspi/` is gitignored: `git check-ignore -q ./qrspi/`. If it is not, offer to add it — do not edit `.gitignore` without their agreement. Without this, artifacts show as uncommitted work and the helper's `dirty-tree` finding fires on every command.
-5. For a new workspace, write `request.md` with the feature request/intent. Preserve any human-supplied context in optional `background.md`.
-6. Stop for human confirmation that a new `request.md` captures the intent.
+5. Check whether the project has any existing source to research: a repo with no commits, or with no tracked files outside `./qrspi/` and common scaffolding (README, license, lockfiles, CI config), is greenfield. If so, note that plainly in `request.md` (e.g. `## Project state` — `Greenfield: no existing codebase to research.`). Query can't see the codebase and would otherwise generate questions assuming prior code exists; Research would otherwise spend a full pass answering each one "Not found" instead of knowing this upfront.
+6. For a new workspace, write `request.md` with the feature request/intent. Preserve any human-supplied context in optional `background.md`.
+7. Stop for human confirmation that a new `request.md` captures the intent.
 
 ## Output Format
 `request.md` is freeform prose or a short list — whatever the user actually said. No acceptance criteria and no behavioral delta (that's Spec's job). Avoid writing a proposed technical approach here if you can help it — a stated approach at this stage biases Query's questions and Research's framing, the same way it would if it leaked into `queries.md` directly. `background.md`, when present, is for human context and is not passed to Query or Research automatically.

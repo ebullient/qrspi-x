@@ -58,7 +58,7 @@ A generic fallback is not behaviorally equivalent to a registered agent when the
 
 ### Skill frontmatter and style
 
-`when_to_use` should distinguish the skill from adjacent skills and say what to use instead. Each skill should open with a short `## Core Philosophy` section stating the one rule it exists to enforce.
+There is no separate `when_to_use` field — it isn't part of the portable [Agent Skills spec](https://agentskills.io/specification#frontmatter). Fold disambiguation into `description` itself: what the skill does, then (after an em dash) what to use instead for adjacent cases. Each skill should open with a short `## Core Philosophy` section stating the one rule it exists to enforce.
 
 Write instructions in the order they should be followed, with the reason attached to counterintuitive rules. Prefer mechanical criteria over judgment where a rule must hold. Use second person for agents and imperative voice for skills.
 

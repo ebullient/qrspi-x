@@ -1,7 +1,6 @@
 ---
 name: shape
-description: 'Use when a feature has settled intent and codebase facts but multiple viable implementation approaches remain.'
-when_to_use: 'Use optionally after Query ↔ Research and before Spec when the solution direction is not obvious. Skip it and use `qrspi-x:spec` when one reasonable approach is clear; use `qrspi-x:query` or `qrspi-x:research` when intent or codebase facts are still unclear.'
+description: 'Use when a feature has settled intent and codebase facts but multiple viable implementation approaches remain — optionally after Query ↔ Research and before Spec when the solution direction is not obvious. Skip it and use `qrspi-x:spec` when one reasonable approach is clear; use `qrspi-x:query` or `qrspi-x:research` when intent or codebase facts are still unclear.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

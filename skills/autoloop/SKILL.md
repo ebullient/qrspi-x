@@ -1,7 +1,6 @@
 ---
 name: autoloop
-description: 'Use when a trusted QRSPI spec and plan should run unattended for one phase or all remaining phases.'
-when_to_use: 'Use when a `./qrspi/<feature>/` workspace has an approved spec and plan and you want unattended execution. For human-gated execution, use `qrspi-x:workflow` or `qrspi-x:implement`.'
+description: 'Use when a `./qrspi/<feature>/` workspace has an approved spec and plan and you want unattended execution, running one phase or all remaining phases. For human-gated execution, use `qrspi-x:workflow` or `qrspi-x:implement` instead.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

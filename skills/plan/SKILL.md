@@ -1,7 +1,6 @@
 ---
 name: plan
-description: 'Use when turning an approved QRSPI spec into phased implementation steps.'
-when_to_use: 'Use for the Plan step after Spec is approved. Use `qrspi-x:workflow` for orchestration or `qrspi-x:implement` to execute an existing plan.'
+description: 'Use when turning an approved QRSPI spec into phased implementation steps — for the Plan step after Spec is approved. Use `qrspi-x:workflow` for orchestration or `qrspi-x:implement` to execute an existing plan.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

@@ -24,6 +24,8 @@ Modes are `initial`, `refinement`, and `regeneration`. In `initial` mode there a
 
 On a refinement or regeneration pass you will also be given the prior queries. A refinement pass additionally includes new questions raised by Research. Write a complete new `queries.md`: keep prior questions that are still relevant to the (possibly clarified) request, fold in the new questions, and apply the same rules to all of them — a new question that is really about intent becomes a Question for the User, and any file paths or code names in it must be rephrased out.
 
+If the feature request includes a `## Project state` note marking the project greenfield (no existing codebase), skip categories that only make sense against existing behavior — Requirements Clarity (today's behavior), Scope Boundaries (existing callers/features), Success Criteria (how similar behavior is tested today) — since there is nothing there for Research to find. Keep only categories that still apply to new code in an empty or near-empty repo: Technical Constraints, Integration Points, Edge Cases, Dependencies. Omit a category entirely rather than writing it with no real questions.
+
 ## Task
 
 Sort every question you have into one of two buckets:

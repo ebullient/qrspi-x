@@ -1,7 +1,6 @@
 ---
 name: implement
-description: 'Use when executing or resuming a QRSPI implementation plan.'
-when_to_use: 'Use for the Implement step of a QRSPI workflow or to resume an interrupted implementation. Use `qrspi-x:autoloop` only when the human explicitly chooses unattended execution.'
+description: 'Use when executing or resuming a QRSPI implementation plan — for the Implement step of a QRSPI workflow or to resume an interrupted implementation. Use `qrspi-x:autoloop` only when the human explicitly chooses unattended execution.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

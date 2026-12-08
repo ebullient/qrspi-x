@@ -1,7 +1,6 @@
 ---
 name: review
-description: 'Use when adversarially reviewing QRSPI changes against a spec.'
-when_to_use: 'Use for a phase checkpoint, final review, or one-off review of a QRSPI change against its spec. Use `qrspi-x:implement` to fix findings; Review only reports them.'
+description: 'Use when adversarially reviewing QRSPI changes against a spec — for a phase checkpoint, final review, or one-off review of a QRSPI change against its spec. Review only reports findings; see "After the Reviewer Returns" for how findings get fixed.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---
@@ -91,6 +90,8 @@ This review checks the diff against `spec.md` and writes the workflow's verdict 
 3. If the explainer was also spawned, note that `explain/<label>.md` is available as supplementary reading — do not merge its content into the verdict or treat it as part of the review.
 4. If the helper is available, run `qrspi-x log review --feature <feature> --project <path> --label <label>` and surface returned findings. The helper reads the verdict from the artifact.
 5. Stop for the human's decision: **FAIL** offers fix/re-implement/spec/plan options; **PASS WITH CONDITIONS** offers address-and-re-review; **PASS** at a checkpoint continues the phase, otherwise the next phase or Final Review.
+    - If the plan still has open phases or steps (not all `[x]`), **fix** means resuming `qrspi-x:implement` to correct the relevant step(s) in place.
+    - If every phase and step is already `[x]` — a final review, or a checkpoint on a plan with nothing left to implement — `qrspi-x:implement` has no open step to attach the fix to and will find nothing to do. Address the findings directly (edit the code, or add a plan phase first via **Inserting a Phase** in `qrspi-x:plan` if the fix is substantial enough to want its own reviewable step), then re-review.
 
 Do not fix issues or create PRs automatically.
 

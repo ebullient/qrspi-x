@@ -1,7 +1,6 @@
 ---
 name: research
-description: 'Use when answering QRSPI research questions with facts from the codebase.'
-when_to_use: 'Use for the Research step, including repeat runs in a Query ↔ Research cycle. Use `qrspi-x:query` when research reveals a question the code cannot answer.'
+description: 'Use when answering QRSPI research questions with facts from the codebase — for the Research step, including repeat runs in a Query ↔ Research cycle. Use `qrspi-x:query` when research reveals a question the code cannot answer.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

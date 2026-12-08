@@ -1,7 +1,6 @@
 ---
 name: spec
-description: 'Use when defining the behavioral delta for a QRSPI feature.'
-when_to_use: 'Use for the Spec step after Query ↔ Research and, when needed, optional Shape are complete. Use `qrspi-x:shape` if multiple implementation approaches remain; use `qrspi-x:query` or `qrspi-x:research` if intent or codebase facts are still unclear.'
+description: 'Use when defining the behavioral delta for a QRSPI feature — for the Spec step after Query ↔ Research and, when needed, optional Shape are complete. Use `qrspi-x:shape` if multiple implementation approaches remain; use `qrspi-x:query` or `qrspi-x:research` if intent or codebase facts are still unclear.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---

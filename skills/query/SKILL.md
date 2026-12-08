@@ -1,7 +1,6 @@
 ---
 name: query
-description: 'Use when generating isolated research questions from a QRSPI feature request.'
-when_to_use: 'Use for the Query step, including refinement after Research surfaces new questions. Use `qrspi-x:research` to answer the questions; Query must not read the codebase.'
+description: 'Use when generating isolated research questions from a QRSPI feature request — for the Query step, including refinement after Research surfaces new questions. Use `qrspi-x:research` to answer the questions; Query must not read the codebase.'
 disable-model-invocation: false
 compatibility: Node 22+
 ---
